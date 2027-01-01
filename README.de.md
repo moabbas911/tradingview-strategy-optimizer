@@ -2,9 +2,9 @@
 
 [English](README.md) · **Deutsch**
 
-**Backtesten und optimieren Sie die Pine-Script-Strategie auf Ihrem TradingView-Chart, und prüfen Sie dann, ob die besten Einstellungen halten oder nur Glück hatten.** Eine kostenlose Browser-Erweiterung für Chrome und Edge, auch auf Deutsch.
+**Backtesten und optimieren Sie die Pine-Script-Strategie auf Ihrem TradingView-Chart, und prüfen Sie dann, ob die besten Einstellungen halten oder nur Glück hatten.** Eine kostenlose Browser-Erweiterung für Chrome, Edge und Firefox, auch auf Deutsch.
 
-### [➜ Kostenlos zu Chrome hinzufügen](https://chromewebstore.google.com/detail/pjgikffklocmefghdipdiidfebgbklon?hl=de)
+### [➜ Kostenlos zu Chrome hinzufügen](https://chromewebstore.google.com/detail/pjgikffklocmefghdipdiidfebgbklon?hl=de) · [Version für Firefox](https://addons.mozilla.org/firefox/addon/trading-strategy-optimizer/)
 
 [Website](https://moabbas911.github.io/de/) · [Schnellstart](https://moabbas911.github.io/de/start) · [Video](https://youtu.be/-gUqxCZSI7I)
 
